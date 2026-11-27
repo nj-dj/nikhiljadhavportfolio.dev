@@ -2,14 +2,13 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nikhil Jadhav | Full Stack Developer & Applied GenAI Engineer",
+  title: "Nikhil Jadhav | Full Stack Developer & AI Integration",
   description:
-    "Portfolio of Nikhil Dilip Jadhav, a Full Stack Developer with 7+ years of experience in SaaS, ecommerce, enterprise systems, WordPress, and Applied GenAI.",
+    "Portfolio of Nikhil Jadhav, a Full Stack Developer with 5+ years of experience in SaaS, ecommerce, enterprise systems, and practical AI integration.",
   keywords: [
     "Nikhil Jadhav",
     "Full Stack Developer",
-    "Applied GenAI",
-    "Next.js Developer",
+    "AI Integration",
     "Laravel Developer",
     "React Developer",
     "Mumbai Developer"
@@ -17,9 +16,9 @@ export const metadata: Metadata = {
   authors: [{ name: "Nikhil Dilip Jadhav" }],
   creator: "Nikhil Dilip Jadhav",
   openGraph: {
-    title: "Nikhil Jadhav | Full Stack Developer & Applied GenAI Engineer",
+    title: "Nikhil Jadhav | Full Stack Developer & AI Integration",
     description:
-      "7+ years building enterprise SaaS, ecommerce, booking platforms, HR automation, WordPress projects, and LLM-powered workflows.",
+      "5+ years building enterprise SaaS, ecommerce, booking platforms, HR automation, and LLM-powered workflows.",
     type: "website",
     locale: "en_IN"
   }

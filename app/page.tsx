@@ -237,7 +237,7 @@ function Experience() {
     <section id="experience" className="section-shell">
       <SectionHeader
         eyebrow="Experience"
-        title="Seven years of building and improving production business systems."
+        title="5+ years building and improving production business systems."
       />
 
       <div className="mx-auto max-w-5xl">
@@ -286,7 +286,7 @@ function Contact() {
             Let’s build something useful, fast, and production-ready.
           </h2>
           <p className="mt-5 text-base leading-8 text-slate-300">
-            Open to senior full-stack roles, Applied GenAI product work, backend-heavy SaaS
+            Open to senior full-stack roles, AI integration work, backend-heavy SaaS
             systems, and high-quality web builds.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">

@@ -15,16 +15,16 @@ import {
 
 export const profile = {
   name: "Nikhil Dilip Jadhav",
-  title: "Full Stack Developer | Applied GenAI Engineer",
+  title: "Full Stack Developer | AI Integration",
   location: "Mumbai, India",
   email: "nikjadhav9@gmail.com",
-  resumeUrl: "/Applied GenAI-Nikhil-Jadhav-Full Stack Developer.pdf",
+  resumeUrl: "/Resume_Nikhil_Jadhav.pdf",
   linkedIn: "https://www.linkedin.com/in/nikhil-jadhav-2a131235/",
   github: "https://github.com/nikhiljadhav",
   summary:
-    "Full Stack Engineer with 7+ years of experience building enterprise SaaS, ecommerce, HR automation, and production web platforms. Currently focused on Applied GenAI, integrating LLM APIs into real systems for support automation, ticket summarization, and knowledge workflows.",
+    "Full Stack Developer with 5+ years of experience architecting scalable web applications with PHP, Laravel, MySQL, JavaScript, React, and AngularJS. I build production systems for enterprise device management and ecommerce, and integrate OpenAI, Gemini, and Groq APIs to deliver practical AI features.",
   intro:
-    "I build secure, scalable product experiences across frontend, backend, data, and AI-assisted workflows, with a strong track record of shipping production modules for SaaS, ecommerce, booking, and enterprise HR systems."
+    "I build secure, scalable web products across frontend, backend, data, and AI-assisted workflows, with hands-on experience in enterprise device management, ecommerce, hotel booking, and HR systems."
 };
 
 export const navItems = [
@@ -36,7 +36,7 @@ export const navItems = [
 ];
 
 export const highlights = [
-  { label: "Years Experience", value: "7+" },
+  { label: "Years Experience", value: "5+" },
   { label: "Core Modules Shipped", value: "40+" },
   { label: "SaaS Devices Managed", value: "310+" },
   { label: "Performance Gains", value: "120x" }
@@ -68,10 +68,9 @@ export const skillGroups = [
     title: "Frontend",
     icon: Code2,
     skills: [
-      { name: "React / Next.js", level: 92 },
-      { name: "TypeScript", level: 88 },
+      { name: "React / ReactJS", level: 92 },
+      { name: "JavaScript", level: 94 },
       { name: "Tailwind CSS / shadcn/ui", level: 90 },
-      { name: "JavaScript / jQuery", level: 94 },
       { name: "HTML5 / CSS3", level: 95 },
       { name: "AngularJS", level: 78 }
     ]
@@ -81,11 +80,10 @@ export const skillGroups = [
     icon: Database,
     skills: [
       { name: "PHP / Laravel", level: 94 },
-      { name: "Node.js", level: 82 },
       { name: "REST APIs", level: 92 },
-      { name: "Prisma ORM", level: 84 },
-      { name: "SOAP Integrations", level: 78 },
-      { name: "Authentication / RBAC", level: 90 }
+      { name: "SOAP Integrations", level: 88 },
+      { name: "JWT / RBAC / REST APIs", level: 90 },
+      { name: "Microservices", level: 78 }
     ]
   },
   {
@@ -93,22 +91,21 @@ export const skillGroups = [
     icon: Wrench,
     skills: [
       { name: "MySQL", level: 94 },
-      { name: "PostgreSQL", level: 86 },
-      { name: "Redis Caching", level: 80 },
-      { name: "CI/CD", level: 82 },
-      { name: "Testing & Debugging", level: 84 },
-      { name: "Documentation", level: 88 }
+      { name: "Redis", level: 84 },
+      { name: "Docker / Git", level: 86 },
+      { name: "CI/CD / Vercel", level: 82 },
+      { name: "Agile / Scrum", level: 84 }
     ]
   },
   {
     title: "AI & Product",
     icon: Sparkles,
     skills: [
-      { name: "LLM APIs", level: 84 },
+      { name: "LLM APIs (OpenAI / Gemini / Groq)", level: 84 },
       { name: "Prompt Engineering", level: 86 },
-      { name: "Context-Aware AI Workflows", level: 82 },
-      { name: "UX/UI Collaboration", level: 88 },
-      { name: "Agile Delivery", level: 90 }
+      { name: "Multi-Model Failover", level: 80 },
+      { name: "AI-Assisted Development", level: 88 },
+      { name: "Gemini Vision APIs", level: 76 }
     ]
   }
 ];
@@ -116,15 +113,15 @@ export const skillGroups = [
 export const experiences = [
   {
     company: "Highguts Solutions",
-    role: "Freelance Software Engineer",
+    role: "Full Stack Engineer & AI Integration",
     client: "OTTSIM - AI-Enhanced SaaS Platform",
-    duration: "Mar 2025 - Feb 2026",
+    duration: "Mar 2025 - May 2026",
     description:
       "Built AI-assisted SaaS modules across frontend, backend, authentication, reporting, and data infrastructure.",
     achievements: [
       "Implemented LLM-powered ticket summarization and smart replies using context-aware prompts and API-based LLM integration.",
       "Built analytics dashboards with Recharts for carrier usage, geographic distribution, top consumers, and CSV exports.",
-      "Designed PostgreSQL schemas with Prisma, cache tables, background sync jobs, NextAuth.js, 2FA, JWT sessions, and responsive shadcn/ui interfaces."
+      "Designed MySQL cache tables and background sync jobs, implemented TOTP-based 2FA and role-aware access, and built responsive interfaces with shadcn/ui and Tailwind CSS."
     ]
   },
   {
@@ -174,15 +171,14 @@ export const projects = [
     description:
       "AI-enhanced enterprise SaaS platform for managing 310+ mobile hotspot devices with real-time monitoring, reporting, RBAC, 2FA, and LLM-powered support workflows.",
     technologies: [
-      "Next.js",
-      "TypeScript",
       "React",
-      "Node.js",
-      "Prisma",
-      "PostgreSQL",
+      "MySQL",
       "Redis",
+      "SOAP API",
       "LLM APIs",
-      "Tailwind"
+      "shadcn/ui",
+      "Tailwind CSS",
+      "Recharts"
     ],
     metrics: ["21-120x cache performance gains", "90% fewer external API calls", "60+ granular permissions"],
     liveUrl: null
@@ -203,7 +199,7 @@ export const projects = [
       "Hotel room booking platform with real-time availability, customer booking flows, owner dashboards, pricing, cancellations, payments, and production support.",
     technologies: ["PHP", "MySQL", "JavaScript", "AJAX", "REST APIs", "CSS3"],
     metrics: ["Real-time availability", "Admin and owner dashboards", "Production deployments"],
-    liveUrl: null
+    liveUrl: "https://villagearoma.in/"
   },
   {
     title: "myJD",
